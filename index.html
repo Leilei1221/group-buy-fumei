@@ -150,11 +150,8 @@ const CATEGORIES = {
     { id:'p22', name:'活凍大白蝦', spec:'超大尺寸', price:350, img:'images/p22.avif' },
     { id:'p23', name:'台灣手切松阪豬', spec:'160g', price:210, img:'images/p23.avif' },
   ],
-  '湯品小菜': [
-    { id:'p11', name:'竹筍西魯肉', spec:'獨享包', price:149, img:'images/p11.avif' },
-    { id:'p12', name:'海鮮西魯肉', spec:'3入裝', price:380, img:'images/p12.avif' },
-  ],
   '其他好物': [
+    { id:'p11', name:'竹筍西魯肉', spec:'獨享包', price:149, img:'images/p11.avif' },
     { id:'p14', name:'海瑞×富美 豆腐乳貢丸', spec:'獨家聯名', price:199, img:'images/p14.avif' },
     { id:'p15', name:'干貝小魚乾辣椒', spec:'', price:200, img:'images/p15.avif' },
     { id:'p24', name:'黑糖木耳茶', spec:'', price:150, img:'images/p24.avif' },
@@ -162,7 +159,7 @@ const CATEGORIES = {
   ]
 };
 
-const ICONS = { '經典年菜':'🏮','點心炸物':'🥟','海鮮肉品':'🦐','湯品小菜':'🍲','其他好物':'🎁' };
+const ICONS = { '經典年菜':'🏮','點心炸物':'🥟','海鮮肉品':'🦐','其他好物':'🎁' };
 
 const ALL_PRODUCTS = [];
 Object.values(CATEGORIES).forEach(arr => arr.forEach(p => ALL_PRODUCTS.push(p)));
